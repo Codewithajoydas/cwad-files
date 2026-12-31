@@ -315,7 +315,11 @@ export default function ConvertImagePage() {
                       max={100}
                       step={1}
                       value={[quality]}
-                      onValueChange={(val) => setQuality(val[0])}
+                      onValueChange={(val) => {
+                        if (Array.isArray(val)) {
+                          setQuality(val[0]);
+                        }
+                      }}
                     />
                   </div>
                 )}

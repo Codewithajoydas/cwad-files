@@ -274,9 +274,11 @@ export default function CompressImagePage() {
                                         max={4096}
                                         step={10}
                                         value={[maxWidthOrHeight]}
-                                        onValueChange={(val) =>
-                                            setMaxWidthOrHeight(val[0])
-                                        }
+                                        onValueChange={(val) => {
+                                            if (Array.isArray(val)) {
+                                                setMaxWidthOrHeight(val[0]);
+                                            }
+                                        }}
                                     />
                                 </div>
 

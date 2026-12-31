@@ -105,7 +105,8 @@ export default function TrimVideoPage() {
         handleFileSelect(e.dataTransfer.files?.[0]);
     };
 
-    const handleRangeChange = (values: number[]) => {
+    const handleRangeChange = (values: number | readonly number[]) => {
+        if (!Array.isArray(values)) return;
         const [newStart, newEnd] = values;
         setStartTime(newStart);
         setEndTime(newEnd);
