@@ -1,0 +1,222 @@
+import type { MetadataRoute } from "next";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  return [
+  {
+    url: "https://cwad-files.codewithajoydas.in/spreadsheet/to-csv",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "daily",
+    priority: 1,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/image/compress",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/image/convert",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/image/resize",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/image/crop",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/pdf/compress",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/pdf/merge",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/pdf/split",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/pdf/image-to-pdf",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/pdf/to-image",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/spreadsheet/xlsx-to-xls",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/spreadsheet/xls-to-xlsx",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/spreadsheet/to-excel",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/spreadsheet/to-json",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/spreadsheet/to-html",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/spreadsheet/merge",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/video/compress",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/video/convert",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/video/trim",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/video/to-audio",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/audio/convert",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/audio/compress",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/audio/trim",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/archive/zip",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/archive/extract",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/archive/convert",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/archive/tar",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/archive/merge",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/archive/inspect",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/data/json-to-csv",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/data/csv-to-json",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/data/convert",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/data/to-sql",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/data/markdown-html",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  },
+  {
+    url: "https://cwad-files.codewithajoydas.in/data/json-format",
+    lastModified: new Date("2027-01-01"),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  }
+  ];
+}
